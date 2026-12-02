@@ -35,14 +35,13 @@ information extraction, and predictive modeling.
 
 ## Research Interests
 
-- **Deep Learning:** transformers, embedding models, diffusion models
-- **Information Retrieval:** semantic search, RAG, recommender systems
-- **Adversarial Machine Learning:** data poisoning, evasion attacks, model extraction
-- **LLM Security:** jailbreaking, prompt injection, distillation, agentic system security
+- **Deep Learning:** transformers, embedding models
+- **LLM Applications:** prompt optimization, retrieval-augmented generation
+- **Trustworthy AI:** agentic system security, AI benchmarking & evaluation
 
 ## Skills
 
-- **Math Specialties:** multivariable calculus, linear algebra, probability & statistics, cryptography
+- **Math Specialties:** linear algebra, probability & statistics, real analysis, number theory, cryptography
 - **Computer Programming:** Python, R, SQL, SAS, Git, Bash
 - **DevOps:** Docker, Kubernetes, GitLab CI/CD
 - **AI Technologies:** LangChain, LlamaIndex, FastMCP, AutoGen, Inspect, Harbor, Claude Code
