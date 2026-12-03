@@ -7,27 +7,6 @@
     "text": "Fine Cooking Analytics\n\n\nStreamlit app for searching recipes from Fine Cooking magazine (1994–2019).\n\n\nPython Streamlit OCR Embedding UMAP"
   },
   {
-    "objectID": "blog/posts/2026/20261017/index.html",
-    "href": "blog/posts/2026/20261017/index.html",
-    "title": "Fine Cooking Analytics (Part 1)",
-    "section": "",
-    "text": "When Fine Cooking was discontinued in 2022, I knew I had to do something about it.\nWhat is Fine Cooking, you ask? It’s a cooking magazine known for its high-quality, thoroughly-tested recipes written by professional chefs. The first issue was published back in 1994. My parents are very fond of Fine Cooking and went out of their way to collect every issue. Many of my family’s favorite recipes come from the magazine, from simple weeknight dinners to fancy holiday dishes.\nSadly, Fine Cooking was sold to a different publisher in June 2020 and many of the staff were cut during the COVID-19 pandemic. The magazine was officially discontinued a couple of years later in September 2022. Searching for recipes in my family’s printed collection is time-consuming and impractical. I decided that digitalizing Fine Cooking would be an interesting and useful data science project."
-  },
-  {
-    "objectID": "blog/posts/2026/20261017/index.html#introduction",
-    "href": "blog/posts/2026/20261017/index.html#introduction",
-    "title": "Fine Cooking Analytics (Part 1)",
-    "section": "",
-    "text": "When Fine Cooking was discontinued in 2022, I knew I had to do something about it.\nWhat is Fine Cooking, you ask? It’s a cooking magazine known for its high-quality, thoroughly-tested recipes written by professional chefs. The first issue was published back in 1994. My parents are very fond of Fine Cooking and went out of their way to collect every issue. Many of my family’s favorite recipes come from the magazine, from simple weeknight dinners to fancy holiday dishes.\nSadly, Fine Cooking was sold to a different publisher in June 2020 and many of the staff were cut during the COVID-19 pandemic. The magazine was officially discontinued a couple of years later in September 2022. Searching for recipes in my family’s printed collection is time-consuming and impractical. I decided that digitalizing Fine Cooking would be an interesting and useful data science project."
-  },
-  {
-    "objectID": "blog/posts/2026/20261017/index.html#first-steps",
-    "href": "blog/posts/2026/20261017/index.html#first-steps",
-    "title": "Fine Cooking Analytics (Part 1)",
-    "section": "First Steps",
-    "text": "First Steps"
-  },
-  {
     "objectID": "blog/posts/2026/20260805/index.html",
     "href": "blog/posts/2026/20260805/index.html",
     "title": "Hello World",
@@ -46,7 +25,7 @@
     "href": "blog/index.html",
     "title": "Blog",
     "section": "",
-    "text": "Fine Cooking Analytics (Part 1)\n\n\n\n2026\n\ndata science\n\nFC Analytics\n\n\n\n\n\n\n\n\n\nOct 17, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nDeterminants, Permutations, Oh My!\n\n\n\n2026\n\nmath\n\n\n\n\n\n\n\n\n\nAug 8, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nHello World\n\n\n\n2026\n\n\n\n\n\n\n\n\n\nAug 5, 2026\n\n\n\n\n\nNo matching items"
+    "text": "Determinants, Permutations, Oh My!\n\n\n\n2026\n\nmath\n\n\n\n\n\n\n\n\n\nAug 8, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nHello World\n\n\n\n2026\n\n\n\n\n\n\n\n\n\nAug 5, 2026\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "blog/posts/2026/20260808/index.html",
