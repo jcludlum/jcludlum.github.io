@@ -10,7 +10,35 @@
 <atom:link href="https://jcludlum.github.io/blog/index.xml" rel="self" type="application/rss+xml"/>
 <description>Applied Research Mathematician</description>
 <generator>quarto-1.10.18</generator>
-<lastBuildDate>Sat, 08 Aug 2026 04:00:00 GMT</lastBuildDate>
+<lastBuildDate>Sat, 17 Oct 2026 04:00:00 GMT</lastBuildDate>
+<item>
+  <title>Fine Cooking Analytics (Part 1)</title>
+  <link>https://jcludlum.github.io/blog/posts/2026/20261017/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<section id="introduction" class="level2">
+<h2 class="anchored" data-anchor-id="introduction">Introduction</h2>
+<p>When <em>Fine Cooking</em> was discontinued in 2022, I knew I had to do something about it.</p>
+<p>What is <em>Fine Cooking</em>, you ask? It’s a cooking magazine known for its high-quality, thoroughly-tested recipes written by professional chefs. The first issue was published back in 1994. My parents are very fond of <em>Fine Cooking</em> and went out of their way to collect every issue. Many of my family’s favorite recipes come from the magazine, from simple weeknight dinners to fancy holiday dishes.</p>
+<p>Sadly, <em>Fine Cooking</em> was sold to a different publisher in June 2020 and many of the staff were cut during the COVID-19 pandemic. The magazine was officially discontinued a couple of years later in September 2022. Searching for recipes in my family’s printed collection is time-consuming and impractical. I decided that digitalizing <em>Fine Cooking</em> would be an interesting and useful data science project.</p>
+</section>
+<section id="first-steps" class="level2">
+<h2 class="anchored" data-anchor-id="first-steps">First Steps</h2>
+
+
+</section>
+
+ ]]></description>
+  <category>2026</category>
+  <category>data science</category>
+  <category>FC Analytics</category>
+  <guid>https://jcludlum.github.io/blog/posts/2026/20261017/</guid>
+  <pubDate>Sat, 17 Oct 2026 04:00:00 GMT</pubDate>
+</item>
 <item>
   <title>Determinants, Permutations, Oh My!</title>
   <link>https://jcludlum.github.io/blog/posts/2026/20260808/</link>
